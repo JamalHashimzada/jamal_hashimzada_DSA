@@ -61,6 +61,6 @@ jupyter notebook notebooks/final_analysis.ipynb
 
 - [x] Checkpoint 1 - data collection, EDA, hypothesis testing
 - [x] Checkpoint 2 - machine learning
-- [ ] Final
+- [x] Final
 
 AI was used.
