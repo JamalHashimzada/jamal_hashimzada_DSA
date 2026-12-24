@@ -11,9 +11,9 @@ This is my DSA 210 project. Basically I wanted to see if things like sleep, soci
 
 ## What I found
 
-**More social media goes with a higher score.** This was my first hypothesis, and the only one of my four Checkpoint 1 tests that passes after correcting for multiple tests (p = 0.027). It does not pass a stricter test that allows a link in either direction, so I treat it as some evidence, not strong evidence.
+**More social media goes with a higher score.** This was my first hypothesis, and the only one of my four Checkpoint 1 tests that passes after correcting for multiple tests (p = 0.027). It does not pass a stricter test that allows a link in either direction, so I don't count it as strong evidence.
 
-**Stress has the strongest link with the score.** I added stress after Checkpoint 1 and compared six habits in the same way. Stress and unfinished tasks passed. Study time showed almost no link.
+**Stress has the strongest link with the score.** Stress was one of the habits in my proposal, but I had no formal hypothesis for it in Checkpoint 1, so this part is exploratory. I compared six habits in the same way. Stress and unfinished tasks passed. Study time showed almost no link.
 
 ![Correlation of six habits with the procrastination score](figures/correlations.png)
 
@@ -32,7 +32,7 @@ This is my DSA 210 project. Basically I wanted to see if things like sleep, soci
 | Column | Meaning |
 |---|---|
 | `sleep_hours`, `study_hours` | Hours slept and studied |
-| `screen_time`, `social_media_time` | Hours from my phone's built-in tracker |
+| `screen_time`, `social_media_time` | Hours of phone screen time and social media (Instagram), from my phone's built-in tracker |
 | `planned_tasks`, `completed_tasks` | Tasks planned and finished that day |
 | `stress_level` | My own rating; higher means more stressed |
 | `procrastination_score` | My own rating at the end of the day: 1 is very productive, 10 is procrastinated a lot |
@@ -48,7 +48,7 @@ I based the score on how much I delayed tasks and how distracted I was.
 
 ## Limits
 
-This is one person over 42 days. A sample this small finds strong links and can miss weaker ones. I rated my own procrastination, so a bad mood could raise both my stress level and my score. The score also overlaps with unfinished tasks and social media because of how I defined it. I didn't record deadlines or exams, which could raise both stress and procrastination. My proposal planned to test social media and sleep, but I added stress after seeing the data, so that result needs a new log to confirm it.
+This is one person over 42 days. A sample this small finds strong links and can miss weaker ones. I rated my own procrastination, so a bad mood could raise both my stress level and my score. The score also overlaps with unfinished tasks and social media because of how I defined it. I didn't record deadlines or exams, which could raise both stress and procrastination. I ran the stress test after I had already seen its correlation in Checkpoint 1, so that result needs a new log to confirm it.
 
 ## Run it yourself
 
