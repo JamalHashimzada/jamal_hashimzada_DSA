@@ -6,7 +6,7 @@
 
 This is my DSA 210 project. Basically I wanted to see if things like sleep, social media and studying go together with how much I procrastinate. I tracked myself every day for six weeks, from 3 March to 13 April 2026, and gave myself a procrastination score each day.
 
-- **[Presentation](Presentation.pdf)**: ten slides, opens here on GitHub
+- **[Presentation](Presentation.pdf)**: eight slides, opens here on GitHub
 - [Project Summary for ADHD](Project_Summary_for_ADHD.md): the whole project in a few minutes, no statistics needed
 - [Final analysis](notebooks/final_analysis.ipynb): corrected tests, prediction and limits
 - [Checkpoint 1 notebook](<notebooks/procrastination analysis or EDA (updated).ipynb>): first look at the data and my original hypotheses
