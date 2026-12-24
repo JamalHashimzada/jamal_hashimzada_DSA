@@ -1,6 +1,4 @@
-# 42 days of procrastination
-
-**I tracked it every day. It was the one thing I didn't put off.**
+# Project Summary for ADHD
 
 Most people who procrastinate have a theory about why. Too much phone, not enough sleep, no discipline. I wanted to check mine, so for six weeks I kept a log of my own days and then used it for my DSA 210 project. This is the short version, without the statistics.
 
