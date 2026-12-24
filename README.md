@@ -21,7 +21,7 @@ This is my DSA 210 project. Basically I wanted to see if things like sleep, soci
 
 **Sleep and weekends are open questions.** Shorter nights and weekends both go with higher scores, but neither passes the correction (p = 0.068 for both).
 
-**The habits help to estimate the score.** I trained a model only on earlier days and tested it on the last 21. It was off by 1.2 points on average, compared with 1.7 for always guessing the average so far. It came closer than that guess on 17 of the 21 days. The model needs the habits from the same day, so it can't forecast tomorrow.
+**The habits help to estimate the score.** I trained a model only on earlier days and tested it on the last 21. It was off by 1.2 points on average, compared with 1.7 for always guessing the average so far. It came closer than that guess on 17 of the 21 days. I also tried a random forest (1.6) and a decision tree (1.9), and both did worse than this simpler model. The model needs the habits from the same day, so it can't forecast tomorrow.
 
 ![Model predictions compared with the actual scores](figures/predictions.png)
 
@@ -46,7 +46,7 @@ I based the score on how much I delayed tasks and how distracted I was.
 - **Original hypotheses:** Pearson and Spearman correlations and a t-test, with Holm's correction for four tests.
 - **Six habits:** I shuffled the scores across the days 10,000 times to see how often chance gives a correlation as strong as mine (Spearman), then applied Holm's correction.
 - **Independence:** a Ljung-Box test found no sign of memory from one day to the next (p = 0.85).
-- **Prediction:** ridge regression on five habits, always trained on the past and tested on the next day.
+- **Prediction:** ridge regression on five habits, always trained on the past and tested on the next day. A decision tree and a random forest got the same test, with settings fixed in advance.
 
 ## Limits
 

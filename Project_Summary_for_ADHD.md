@@ -50,6 +50,8 @@ It mattered when I compared weekends with weekdays, because almost half of the "
 
 At the end I trained a small model to guess my score from my sleep, studying, phone time and stress that day. It only learned from days that had already happened. The longer the line in the chart, the more it got me wrong. Overall it did better than guessing my average every time.
 
+I also tried two more complicated models. Both did worse than the simple one, and one of them did worse than guessing my average.
+
 It needs the numbers for the whole day first, so by the time it tells me I procrastinated, I already know.
 
 ## What I still don't know
