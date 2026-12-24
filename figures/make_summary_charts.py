@@ -1,4 +1,4 @@
-"""Draws the four charts used in Tomorrow_Probably.md. Run it from the repository root."""
+"""Draws the four charts used in 42_Days_of_Procrastination.md. Run it from the repository root."""
 import logging
 
 import matplotlib.pyplot as plt
