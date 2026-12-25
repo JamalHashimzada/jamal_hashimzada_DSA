@@ -14,7 +14,9 @@ It's a strange kind of experiment, because the scientist and the lab rat are the
 
 October was my best month. November was worse, and in December almost every day was worse than my average. My score doubled in less than three months.
 
-I don't know why. It wasn't simply stress, because November was more stressful than December. I did spend more time on social media in December, but that doesn't explain all of it either.
+I think I know why. In November almost all my midterms landed in two days, which was crazy. I was stressed all month, but I also studied more than in any other month. After that I rested, and I rested too much. December had only one midterm, so nothing was pushing me. I studied about an hour and a half less per day than in November and spent more time on social media.
+
+That's my own explanation. I can't prove it, because I didn't write my exams down in the log.
 
 It also makes the rest harder to check. If I compared a day in October with a day in December, everything that changed in between would look guilty. So in my tests I only compared days from the same month.
 
@@ -68,6 +70,6 @@ It needs the numbers for the whole day first, so by the time it tells me I procr
 
 I can't say that stress makes me procrastinate. It could easily be the other way round, because a list of unfinished work is stressful too. Maybe they feed each other. It's also only me, so your bad days may look completely different.
 
-If I did it again, I would write down deadlines and exams. A big exam could explain a stressful day and a wasted one at the same time, and my log has no idea when I had one.
+If I did it again, I would write down deadlines and exams. A big exam could explain a stressful day and a wasted one at the same time. I remember when my midterms were, but my log has no idea.
 
 The full tests are in the [final analysis](notebooks/final_analysis.ipynb), and the [README](README.md) explains the data.

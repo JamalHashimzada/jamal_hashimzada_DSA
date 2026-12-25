@@ -13,7 +13,9 @@ This is my DSA 210 project. Basically I wanted to see if things like sleep, soci
 
 ## What I found
 
-**My score doubled during the autumn.** It was 4.0 on average in October, 6.1 in November and 8.1 in December. Because the months are so different, I compare each day only with other days from the same month. Otherwise anything else that changed between October and December would look like a cause.
+**My score doubled during the autumn.** It was 4.0 on average in October, 6.1 in November and 8.1 in December. In November almost all my midterms were in two days, and I studied the most (3.8 hours a day). After that I rested too much. In December I had only one midterm, studied 2.3 hours a day and spent more time on social media. This is my own explanation, and I didn't test it.
+
+Because the months are so different, I compare each day only with other days from the same month. Otherwise anything else that changed between October and December would look like a cause.
 
 ![Procrastination score for every logged day, with the average of each month](figures/months.png)
 
@@ -52,7 +54,7 @@ I based the score on how much I delayed tasks and how distracted I was.
 
 ## Limits
 
-This is one person, and the log has a gap of more than five months. I rated my own procrastination, so a bad mood could raise both my stress level and my score. The score also overlaps with unfinished tasks and social media because of how I defined it. I don't know why the months are so different. I didn't record deadlines or exams, which could raise both stress and procrastination.
+This is one person, and the log has a gap of more than five months. I rated my own procrastination, so a bad mood could raise both my stress level and my score. The score also overlaps with unfinished tasks and social media because of how I defined it. I didn't record deadlines or exams in the log, and they could raise both stress and procrastination. My explanation for November and December comes from memory.
 
 ## Run it yourself
 
