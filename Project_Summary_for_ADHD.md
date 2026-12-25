@@ -49,4 +49,4 @@ Write down my exams and deadlines. I remember when they were, but my log has no 
 
 </details>
 
-Want more? [The slides](Presentation.pdf) take three minutes, and [the final analysis](notebooks/final_analysis.ipynb) has all the tests.
+Want more? The [Official Presentation for The Project](<Official Presentation for The Project.pdf>) takes three minutes, and [the final analysis](notebooks/final_analysis.ipynb) has all the tests.

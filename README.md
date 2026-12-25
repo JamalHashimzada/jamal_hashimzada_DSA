@@ -10,7 +10,7 @@
 |---|---|
 | 1 minute | [Project Summary for ADHD](Project_Summary_for_ADHD.md): six pictures |
 | 2 minutes | The guessing game below |
-| 3 minutes | [The slides](Presentation.pdf) |
+| 3 minutes | [Official Presentation for The Project](<Official Presentation for The Project.pdf>) |
 | More | [The final analysis](notebooks/final_analysis.ipynb) and the [Checkpoint 1 notebook](<notebooks/procrastination analysis or EDA (updated).ipynb>) |
 
 ## Guess first, then click
