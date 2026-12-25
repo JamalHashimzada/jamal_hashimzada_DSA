@@ -6,7 +6,7 @@ Most people who procrastinate have a theory about why. Too much phone, not enoug
 
 ## How it worked
 
-I wrote down how long I slept and studied, how much time went to my phone, what I planned to do, what I really did, and how stressed I was. I did this for six weeks in spring, stopped, and then did it again from 1 October to 25 December. At the end of each day I gave myself a procrastination score. Low meant I was productive. High meant most things had been moved to tomorrow.
+I wrote down how long I slept and studied, how much time went to my phone, what I planned to do, what I really did, and how stressed I was. I did this for six weeks in spring and stopped when I dropped the course. There was no university from June to September, so I started again on 1 October and kept going until 25 December. At the end of each day I gave myself a procrastination score. Low meant I was productive. High meant most things had been moved to tomorrow.
 
 It's a strange kind of experiment, because the scientist and the lab rat are the same person. I was also a generous judge. On 8 April I finished one task out of three and gave myself a perfect score.
 

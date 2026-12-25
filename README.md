@@ -31,7 +31,7 @@ This is my DSA 210 project. Basically I wanted to see if things like sleep, soci
 
 ## The data
 
-[data/procrastination_data.csv](data/procrastination_data.csv) has one row per day, in two parts: 3 March to 13 April 2026 (42 days) and 1 October to 25 December 2026 (86 days). I didn't track anything in between. Inside each part there are no missing days.
+[data/procrastination_data.csv](data/procrastination_data.csv) has one row per day, in two parts: 3 March to 13 April 2026 (42 days) and 1 October to 25 December 2026 (86 days). I didn't track anything in between: I dropped the course, and there was no university from June to September. Inside each part there are no missing days.
 
 | Column | Meaning |
 |---|---|
