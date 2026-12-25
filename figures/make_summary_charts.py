@@ -1,4 +1,4 @@
-"""Draws the six cards used in Project_Summary_for_ADHD.md. Run it from the repository root."""
+"""Draws the six cards used in Project Summary for the ADHD.md. Run it from the repository root."""
 import calendar
 import logging
 
@@ -121,7 +121,7 @@ box(75, 3, 3, 3, BLUE, radius=0.5); write(79.5, 4.5, "got things done", 16, weig
 box(98, 3, 3, 3, RED, radius=0.5); write(102.5, 4.5, "put it all off", 16, weight="normal")
 save()
 
-# 6. The model against the average of the last seven days (same model as in notebooks/final_analysis.ipynb)
+# 6. The model against the average of the last seven days (same model as in notebooks/Final Analysis.ipynb)
 habits = ["sleep_hours", "study_hours", "screen_time", "social_media_time", "stress_level"]
 days = range(21, len(df))
 model_miss = np.mean([abs(make_pipeline(StandardScaler(), Ridge(alpha=1.0)).fit(df[habits][:d], score[:d])

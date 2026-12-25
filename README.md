@@ -8,10 +8,10 @@
 
 | You have | Look at |
 |---|---|
-| 1 minute | [Project Summary for ADHD](Project_Summary_for_ADHD.md): six pictures |
+| 1 minute | [Project Summary for ADHD](Project%20Summary%20for%20the%20ADHD.md): six pictures |
 | 2 minutes | The guessing game below |
-| 3 minutes | [Official Presentation for The Project](<Official Presentation for The Project.pdf>) |
-| More | [The final analysis](notebooks/final_analysis.ipynb) and the [Checkpoint 1 notebook](<notebooks/procrastination analysis or EDA (updated).ipynb>) |
+| 3 minutes | [Official Presentation for The Project](Official%20Presentation%20for%20The%20Project.pdf) |
+| More | [Checkpoint 1: first look at the data](notebooks/procrastination%20analysis%20or%20EDA%20%28updated%29.ipynb), [Checkpoint 2: machine learning on the spring days](notebooks/Machine%20Learning.ipynb) and the [final analysis](notebooks/Final%20Analysis.ipynb) of the whole log |
 
 ## Guess first, then click
 
@@ -112,7 +112,7 @@ This is one person, and the log has a gap of more than five months. I rated my o
 
 ```
 pip install pandas numpy scipy scikit-learn statsmodels matplotlib seaborn jupyter
-jupyter notebook notebooks/final_analysis.ipynb
+jupyter notebook "notebooks/Final Analysis.ipynb"
 ```
 
 </details>
