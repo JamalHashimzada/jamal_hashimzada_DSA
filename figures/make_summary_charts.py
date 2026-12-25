@@ -26,18 +26,23 @@ def blank(width, height):
 
 # 1. Every day, above or below my average
 average = score.mean()
+autumn = int((df["date"] < "2026-10-01").sum())  # position of the first autumn day
+GAP = 4  # empty space between the two parts of the log
+place = [i + GAP * (i >= autumn) for i in df.index]
 fig, ax = blank(11, 6)
-ax.bar(df.index, score - average, width=0.78, color=[RED if s > average else BLUE for s in score])
-ax.plot([-0.6, 41.6], [0, 0], color=INK, lw=1.5)
-ax.text(-0.5, 5.6, "Worse than my average", fontsize=23, fontweight="bold")
-ax.text(-0.5, -4.75, "Better than my average", fontsize=23, fontweight="bold")
-ax.annotate("14 March: 10 out of 10.\nStress was 10 out of 10 too.", (11.5, 4.5), (14, 4.15),
-            va="center", linespacing=1.35, arrowprops={"arrowstyle": "-", "color": INK, "lw": 1.2})
-ax.text(35.2, -4.0, "8 April: a perfect 1.\nI finished 1 task out of 3.", ha="right", va="center", linespacing=1.35)
-ax.text(-0.5, -5.55, "One bar per day, 3 March to 13 April 2026. "
-        f"The line is my average score, {average:.1f}.", color=GREY, fontsize=15)
-ax.set_xlim(-0.8, 41.8)
-ax.set_ylim(-5.8, 6.2)
+ax.bar(place, score - average, width=0.8, color=[RED if s > average else BLUE for s in score])
+ax.plot([-1, autumn - 0.4], [0, 0], color=INK, lw=1.5)
+ax.plot([autumn + GAP - 0.6, place[-1] + 0.6], [0, 0], color=INK, lw=1.5)
+ax.text(-1, 5.5, "Worse than my average", fontsize=23, fontweight="bold")
+ax.text(-1, -5.45, "Better than my average", fontsize=23, fontweight="bold")
+for number, name in [(3, "March"), (4, "April"), (10, "Oct"), (11, "Nov"), (12, "Dec")]:
+    days = [p for p, month in zip(place, df["date"].dt.month) if month == number]
+    ax.text(sum(days) / len(days), -6.25, name, ha="center", color=GREY, fontsize=15)
+ax.text(autumn + GAP / 2 - 0.5, 0, "no\nlog", ha="center", va="center", color=GREY, fontsize=12)
+ax.text(-1, -7, "One bar per day, 3 March to 13 April and 1 October to 25 December 2026. "
+        f"The line is my average score, {average:.1f}.", color=GREY, fontsize=14)
+ax.set_xlim(-1.5, place[-1] + 1.5)
+ax.set_ylim(-7.3, 6.2)
 fig.savefig("figures/summary_days.png")
 
 # 2. Hours on social media and hours studying
@@ -46,8 +51,8 @@ for y, name, value, colour in [(1, "Social media", df["social_media_time"].sum()
                                (0, "Studying", df["study_hours"].sum(), BLUE)]:
     ax.barh(y, value, height=0.42, color=colour)
     ax.text(0, y + 0.3, name, va="bottom", fontsize=18)
-    ax.text(value + 1.5, y, f"{value:.0f} h", va="center", fontsize=26, fontweight="bold")
-ax.set_xlim(0, 142)
+    ax.text(value + 5, y, f"{value:.0f} h", va="center", fontsize=26, fontweight="bold")
+ax.set_xlim(0, 460)
 ax.set_ylim(-0.3, 1.7)
 fig.savefig("figures/summary_hours.png")
 
@@ -62,7 +67,7 @@ for ax, column, name, unit, colour in [(axes[0], "study_hours", "Hours studied",
     ax.plot([0, 1], [low, high], color=colour, lw=7, marker="o", ms=17, solid_capstyle="round")
     lift = df[column].max() * 0.075
     for x, value in [(0, low), (1, high)]:
-        ax.text(x, value + lift, f"{value:.1f}{unit}", ha="center", fontsize=28, fontweight="bold")
+        ax.text(x, value + lift, f"{value + 1e-9:.1f}{unit}", ha="center", fontsize=28, fontweight="bold")
         ax.text(x, -df[column].max() * 0.04, "10 best days" if x == 0 else "10 worst days",
                 ha="center", va="top", color=GREY)
     ax.plot([-0.25, 1.25], [0, 0], color=INK, lw=1.5)
@@ -78,19 +83,21 @@ days = list(range(21, len(df)))
 guess = [make_pipeline(StandardScaler(), Ridge(alpha=1.0)).fit(df[habits][:d], score[:d])
          .predict(df[habits][d:d + 1])[0] for d in days]
 real = score[21:].tolist()
+where = [d + GAP * (d >= autumn) for d in days]
 fig, ax = blank(11, 4.8)
-ax.vlines(days, guess, real, color="#b9b9c2", lw=3)
-ax.scatter(days, guess, s=130, color=BLUE, zorder=3)
-ax.scatter(days, real, s=130, color=RED, zorder=3)
+ax.vlines(where, guess, real, color="#b9b9c2", lw=2)
+ax.scatter(where, guess, s=34, color=BLUE, zorder=3)
+ax.scatter(where, real, s=34, color=RED, zorder=3)
 for level in (1, 5, 10):
-    ax.axhline(level, xmin=0.045, color="#dcdce2", lw=1, zorder=0)
-    ax.text(19.7, level, str(level), va="center", ha="right", color=GREY, fontsize=15)
-ax.scatter([20.2, 25.2], [11.4, 11.4], s=130, color=[RED, BLUE])
-ax.text(20.6, 11.4, "My real score", va="center", fontsize=20, fontweight="bold")
-ax.text(25.6, 11.4, "The model's guess", va="center", fontsize=20, fontweight="bold")
-ax.text(20, -0.2, "24 March to 13 April 2026. 10 is the most procrastination.", color=GREY, fontsize=15)
-ax.set_xlim(19, 41.6)
-ax.set_ylim(-0.6, 12)
+    ax.plot([19.5, where[-1] + 1], [level, level], color="#dcdce2", lw=1, zorder=0)
+    ax.text(18.5, level, str(level), va="center", ha="right", color=GREY, fontsize=15)
+ax.scatter([20.5, 46.5], [11.4, 11.4], s=130, color=[RED, BLUE])
+ax.text(22.5, 11.4, "My real score", va="center", fontsize=20, fontweight="bold")
+ax.text(48.5, 11.4, "The model's guess", va="center", fontsize=20, fontweight="bold")
+ax.text(19.5, -0.4, "24 March to 13 April, then 1 October to 25 December 2026. 10 is the most procrastination.",
+        color=GREY, fontsize=15)
+ax.set_xlim(15, where[-1] + 1.5)
+ax.set_ylim(-0.8, 12)
 fig.savefig("figures/summary_model.png")
 print("mean error", round(sum(abs(g - r) for g, r in zip(guess, real)) / len(real), 2))
 worst = max(zip(days, guess, real), key=lambda t: abs(t[1] - t[2]))

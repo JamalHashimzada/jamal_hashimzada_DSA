@@ -2,13 +2,21 @@
 
 Most people who procrastinate have a theory about why. Too much phone, not enough sleep, no discipline. I wanted to check mine, so I kept a daily log of my own days and then used it for my DSA 210 project. This is the short version, without the statistics.
 
-![Every day's procrastination score compared with my average, with the worst day on 14 March and the best on 8 April](figures/summary_days.png)
+![Every day's procrastination score compared with my average. Most October days are better than average and almost every December day is worse](figures/summary_days.png)
 
 ## How it worked
 
-I wrote down how long I slept and studied, how much time went to my phone, what I planned to do, what I really did, and how stressed I was. At the end of the day I gave myself a procrastination score. Low meant I was productive. High meant most things had been moved to tomorrow.
+I wrote down how long I slept and studied, how much time went to my phone, what I planned to do, what I really did, and how stressed I was. I did this for six weeks in spring, stopped, and then did it again from 1 October to 25 December. At the end of each day I gave myself a procrastination score. Low meant I was productive. High meant most things had been moved to tomorrow.
 
-It's a strange kind of experiment, because the scientist and the lab rat are the same person. I was also a generous judge. On my best day of the whole project I finished one task out of three and gave myself a perfect score.
+It's a strange kind of experiment, because the scientist and the lab rat are the same person. I was also a generous judge. On 8 April I finished one task out of three and gave myself a perfect score.
+
+## Then December happened
+
+October was my best month. November was worse, and in December almost every day was worse than my average. My score doubled in less than three months.
+
+I don't know why. It wasn't simply stress, because November was more stressful than December. I did spend more time on social media in December, but that doesn't explain all of it either.
+
+It also makes the rest harder to check. If I compared a day in October with a day in December, everything that changed in between would look guilty. So in my tests I only compared days from the same month.
 
 ## My to-do lists were too optimistic
 
@@ -18,11 +26,11 @@ So even my good days look like failures on paper. The person who writes my lists
 
 ## The phone won, but only just
 
-![125 hours on social media and 105 hours studying](figures/summary_hours.png)
+![406 hours on social media and 348 hours studying](figures/summary_hours.png)
 
 Social media got more of my time than studying did.
 
-It would be easy to stop here and blame the phone. My days with more social media did tend to be worse. One of my tests found a link and a stricter one couldn't confirm it, so I'd call it a maybe. Part of it is also my own fault, because being distracted was one of the things I looked at when I scored the day.
+It would be easy to stop here and blame the phone. My days with more social media did tend to be worse, and with the longer log that link passed both of my tests. But it's weaker than the one with stress. Part of it is also my own fault, because being distracted was one of the things I looked at when I scored the day.
 
 ## Bad days weren't lazy days
 
@@ -30,33 +38,35 @@ It would be easy to stop here and blame the phone. My days with more social medi
 
 This is the most surprising part of the project. I took my best days and my worst days and put them next to each other. I had studied for about the same time on both.
 
-What changed was stress. On the worst days it was clearly higher, and it followed my score more closely than any other habit in the log.
+What changed was stress. On the worst days it was clearly higher, and inside a month it followed my score more closely than any other habit in the log.
 
-I also slept a bit less on the bad days, but with a log this short I can't be sure that it means something.
+I also slept less on the bad days, about 45 minutes on average. In my first six weeks I couldn't be sure that it meant something. With the longer log it passed the test.
 
 ## A bad day didn't ruin the next one
 
-I also checked if procrastination carries over, so that one lost day pulls the next one down with it. I found no sign of that. A terrible day told me nothing about how tomorrow would go, and neither did a great one.
+I also checked if procrastination carries over, so that one lost day pulls the next one down with it. I found no sign of that. Inside a month, a terrible day didn't make the next one worse.
+
+Bad stretches are real though. December shows that the level can move for weeks.
 
 ## The mistake in my first version
 
 In my first notebook the computer read some of my dates the American way, with the month first. The 4th of March became the 3rd of April, and nearly half of the log ended up on the wrong day. Nothing crashed and the charts looked fine.
 
-It mattered when I compared weekends with weekdays, because almost half of the "weekend" days weren't weekends. With the dates fixed, my weekends do look worse than my weekdays, though I'd need a longer log to be certain.
+It mattered when I compared weekends with weekdays, because almost half of the "weekend" days weren't weekends. With the dates fixed, my weekends looked worse than my weekdays, but I wrote that I'd need a longer log to be certain. Now I have one, and the difference is too small to count.
 
 ## Teaching a computer to judge me
 
-![The model's guess and my real score for each of the last 21 days](figures/summary_model.png)
+![The model's guess and my real score for each of the last 107 days](figures/summary_model.png)
 
 At the end I trained a small model to guess my score from my sleep, studying, phone time and stress that day. It only learned from days that had already happened. The longer the line in the chart, the more it got me wrong. Overall it did better than guessing my average every time.
 
-I also tried two more complicated models. Both did worse than the simple one, and one of them did worse than guessing my average.
+Then I tried a much lazier trick, which was to guess the average of my last seven days. That was almost as good, and in December it beat the model. I also tried two more complicated models, and both did worse than the simple one.
 
 It needs the numbers for the whole day first, so by the time it tells me I procrastinated, I already know.
 
 ## What I still don't know
 
-I can't say that stress makes me procrastinate. It could easily be the other way round, because a list of unfinished work is stressful too. Maybe they feed each other. It's also only me and a short log, so your bad days may look completely different.
+I can't say that stress makes me procrastinate. It could easily be the other way round, because a list of unfinished work is stressful too. Maybe they feed each other. It's also only me, so your bad days may look completely different.
 
 If I did it again, I would write down deadlines and exams. A big exam could explain a stressful day and a wasted one at the same time, and my log has no idea when I had one.
 
