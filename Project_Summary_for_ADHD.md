@@ -1,6 +1,6 @@
 # Project Summary for ADHD
 
-Most people who procrastinate have a theory about why. Too much phone, not enough sleep, no discipline. I wanted to check mine, so for six weeks I kept a log of my own days and then used it for my DSA 210 project. This is the short version, without the statistics.
+Most people who procrastinate have a theory about why. Too much phone, not enough sleep, no discipline. I wanted to check mine, so I kept a daily log of my own days and then used it for my DSA 210 project. This is the short version, without the statistics.
 
 ![Every day's procrastination score compared with my average, with the worst day on 14 March and the best on 8 April](figures/summary_days.png)
 
@@ -32,7 +32,7 @@ This is the most surprising part of the project. I took my best days and my wors
 
 What changed was stress. On the worst days it was clearly higher, and it followed my score more closely than any other habit in the log.
 
-I also slept a bit less on the bad days, but with only six weeks of data I can't be sure that it means something.
+I also slept a bit less on the bad days, but with a log this short I can't be sure that it means something.
 
 ## A bad day didn't ruin the next one
 
@@ -56,7 +56,7 @@ It needs the numbers for the whole day first, so by the time it tells me I procr
 
 ## What I still don't know
 
-I can't say that stress makes me procrastinate. It could easily be the other way round, because a list of unfinished work is stressful too. Maybe they feed each other. It's also only me and only six weeks, so your bad days may look completely different.
+I can't say that stress makes me procrastinate. It could easily be the other way round, because a list of unfinished work is stressful too. Maybe they feed each other. It's also only me and a short log, so your bad days may look completely different.
 
 If I did it again, I would write down deadlines and exams. A big exam could explain a stressful day and a wasted one at the same time, and my log has no idea when I had one.
 

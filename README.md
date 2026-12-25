@@ -4,7 +4,7 @@
 
 ![Study time is almost the same on the ten best and ten worst days, while stress is higher on the worst days](figures/best_vs_worst_days.png)
 
-This is my DSA 210 project. Basically I wanted to see if things like sleep, social media and studying go together with how much I procrastinate. I tracked myself every day for six weeks, from 3 March to 13 April 2026, and gave myself a procrastination score each day.
+This is my DSA 210 project. Basically I wanted to see if things like sleep, social media and studying go together with how much I procrastinate. I tracked myself every day, from 3 March to 13 April 2026, and gave myself a procrastination score each day.
 
 - **[Presentation](Presentation.pdf)**: eight slides, opens here on GitHub
 - [Project Summary for ADHD](Project_Summary_for_ADHD.md): the whole project in a few minutes, no statistics needed
@@ -29,7 +29,7 @@ This is my DSA 210 project. Basically I wanted to see if things like sleep, soci
 
 ## The data
 
-[data/procrastination_data.csv](data/procrastination_data.csv) has one row per day for 42 days, with no missing days.
+[data/procrastination_data.csv](data/procrastination_data.csv) has one row per day from 3 March to 13 April 2026, with no missing days.
 
 | Column | Meaning |
 |---|---|
@@ -50,7 +50,7 @@ I based the score on how much I delayed tasks and how distracted I was.
 
 ## Limits
 
-This is one person over 42 days. A sample this small finds strong links and can miss weaker ones. I rated my own procrastination, so a bad mood could raise both my stress level and my score. The score also overlaps with unfinished tasks and social media because of how I defined it. I didn't record deadlines or exams, which could raise both stress and procrastination. I ran the stress test after I had already seen its correlation in Checkpoint 1, so that result needs a new log to confirm it.
+This is one person and a short log. A sample this small finds strong links and can miss weaker ones. I rated my own procrastination, so a bad mood could raise both my stress level and my score. The score also overlaps with unfinished tasks and social media because of how I defined it. I didn't record deadlines or exams, which could raise both stress and procrastination. I ran the stress test after I had already seen its correlation in Checkpoint 1, so that result needs a new log to confirm it.
 
 ## Run it yourself
 
