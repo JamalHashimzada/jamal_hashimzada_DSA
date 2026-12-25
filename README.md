@@ -34,7 +34,7 @@ This is my DSA 210 project. Basically I wanted to see if things like sleep, soci
 | Column | Meaning |
 |---|---|
 | `sleep_hours`, `study_hours` | Hours slept and studied |
-| `screen_time`, `social_media_time` | Hours of phone screen time and social media (Instagram), from my phone's built-in tracker |
+| `screen_time`, `social_media_time` | Hours of phone screen time and social media, from my phone's built-in tracker |
 | `planned_tasks`, `completed_tasks` | Tasks planned and finished that day |
 | `stress_level` | My own rating; higher means more stressed |
 | `procrastination_score` | My own rating at the end of the day: 1 is very productive, 10 is procrastinated a lot |
