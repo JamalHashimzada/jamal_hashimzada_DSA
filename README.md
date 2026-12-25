@@ -8,9 +8,9 @@
 
 | You have | Look at |
 |---|---|
-| 1 minute | The guessing game below |
+| 1 minute | [Project Summary for ADHD](Project_Summary_for_ADHD.md): six pictures |
+| 2 minutes | The guessing game below |
 | 3 minutes | [The slides](Presentation.pdf) |
-| 5 minutes | [Project Summary for ADHD](Project_Summary_for_ADHD.md), no statistics needed |
 | More | [The final analysis](notebooks/final_analysis.ipynb) and the [Checkpoint 1 notebook](<notebooks/procrastination analysis or EDA (updated).ipynb>) |
 
 ## Guess first, then click
