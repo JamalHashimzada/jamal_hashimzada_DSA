@@ -1,6 +1,6 @@
 # Analyzing and Predicting Procrastination Behavior Using Daily Digital Habits
 
-**I logged 128 days of my own life to find out why I procrastinate. My worst month wasn't the one full of exams. It was the quiet one after.**
+**I log my own days to find out why I procrastinate. My worst month wasn't the one full of exams. It was the quiet one after.**
 
 ![Procrastination score for every logged day, with the average of each month](figures/months.png)
 
@@ -42,7 +42,7 @@ I first noticed the stress link in the spring data. The autumn days alone point 
 
 ![Model predictions compared with the actual scores](figures/predictions.png)
 
-I tested it on 107 days, always training only on earlier ones. Always guessing my average so far misses by 1.9, a random forest by 1.5 and a decision tree by 1.6. The model needs the habits from the same day, so it can't forecast tomorrow.
+I tested it day by day, always training only on earlier days. Always guessing my average so far misses by 1.9, a random forest by 1.5 and a decision tree by 1.6. The model needs the habits from the same day, so it can't forecast tomorrow.
 
 </details>
 
@@ -74,7 +74,7 @@ This is my own explanation, and I didn't test it.
 <details>
 <summary><b>The data</b></summary>
 
-[data/procrastination_data.csv](data/procrastination_data.csv) has one row per day, in two parts: 3 March to 13 April 2026 (42 days) and 1 October to 25 December 2026 (86 days). I didn't track anything in between: I dropped the course, and there was no university from June to September. Inside each part there are no missing days.
+[data/procrastination_data.csv](data/procrastination_data.csv) has one row per day, in two parts: 3 March to 13 April 2026, and from 1 October 2026 on. I didn't track anything in between: I dropped the course, and there was no university from June to September. Inside each part there are no missing days.
 
 | Column | Meaning |
 |---|---|

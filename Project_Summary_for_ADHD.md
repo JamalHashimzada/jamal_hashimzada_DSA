@@ -6,7 +6,7 @@ Most people who procrastinate have a theory about why. Too much phone, not enoug
 
 ## How it worked
 
-I wrote down how long I slept and studied, how much time went to my phone, what I planned to do, what I really did, and how stressed I was. I did this for six weeks in spring and stopped when I dropped the course. There was no university from June to September, so I started again on 1 October and kept going until 25 December. At the end of each day I gave myself a procrastination score. Low meant I was productive. High meant most things had been moved to tomorrow.
+I wrote down how long I slept and studied, how much time went to my phone, what I planned to do, what I really did, and how stressed I was. I did this in spring and stopped when I dropped the course. There was no university from June to September, so I started again on 1 October. At the end of each day I gave myself a procrastination score. Low meant I was productive. High meant most things had been moved to tomorrow.
 
 It's a strange kind of experiment, because the scientist and the lab rat are the same person. I was also a generous judge. On 8 April I finished one task out of three and gave myself a perfect score.
 
@@ -42,7 +42,7 @@ This is the most surprising part of the project. I took my best days and my wors
 
 What changed was stress. On the worst days it was clearly higher, and inside a month it followed my score more closely than any other habit in the log.
 
-I also slept less on the bad days, about 45 minutes on average. In my first six weeks I couldn't be sure that it meant something. With the longer log it passed the test.
+I also slept less on the bad days, about 45 minutes on average. With only the spring days I couldn't be sure that it meant something. With the longer log it passed the test.
 
 ## A bad day didn't ruin the next one
 
@@ -58,7 +58,7 @@ It mattered when I compared weekends with weekdays, because almost half of the "
 
 ## Teaching a computer to judge me
 
-![The model's guess and my real score for each of the last 107 days](figures/summary_model.png)
+![The model's guess and my real score for each day it was tested on](figures/summary_model.png)
 
 At the end I trained a small model to guess my score from my sleep, studying, phone time and stress that day. It only learned from days that had already happened. The longer the line in the chart, the more it got me wrong. Overall it did better than guessing my average every time.
 

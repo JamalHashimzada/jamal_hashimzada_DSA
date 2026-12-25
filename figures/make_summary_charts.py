@@ -39,7 +39,7 @@ for number, name in [(3, "March"), (4, "April"), (10, "Oct"), (11, "Nov"), (12, 
     days = [p for p, month in zip(place, df["date"].dt.month) if month == number]
     ax.text(sum(days) / len(days), -6.25, name, ha="center", color=GREY, fontsize=15)
 ax.text(autumn + GAP / 2 - 0.5, 0, "no\nlog", ha="center", va="center", color=GREY, fontsize=12)
-ax.text(-1, -7, "One bar per day, 3 March to 13 April and 1 October to 25 December 2026. "
+ax.text(-1, -7, "One bar per day, 3 March to 13 April 2026, and from 1 October 2026 on. "
         f"The line is my average score, {average:.1f}.", color=GREY, fontsize=14)
 ax.set_xlim(-1.5, place[-1] + 1.5)
 ax.set_ylim(-7.3, 6.2)
@@ -94,7 +94,7 @@ for level in (1, 5, 10):
 ax.scatter([20.5, 46.5], [11.4, 11.4], s=130, color=[RED, BLUE])
 ax.text(22.5, 11.4, "My real score", va="center", fontsize=20, fontweight="bold")
 ax.text(48.5, 11.4, "The model's guess", va="center", fontsize=20, fontweight="bold")
-ax.text(19.5, -0.4, "24 March to 13 April, then 1 October to 25 December 2026. 10 is the most procrastination.",
+ax.text(19.5, -0.4, "24 March to 13 April 2026, and from 1 October 2026 on. 10 is the most procrastination.",
         color=GREY, fontsize=15)
 ax.set_xlim(15, where[-1] + 1.5)
 ax.set_ylim(-0.8, 12)
